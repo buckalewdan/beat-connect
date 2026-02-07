@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+
+# Environment Variables
+.env
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+
+# Dependency directories
+jspm_packages/
+
+# Build directories
+build/
+dist/
+
+# Miscellaneous
+*.tgz
+*.gz
+*.zip
+*.tar
+*~
